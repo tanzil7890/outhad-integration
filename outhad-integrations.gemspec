@@ -5,8 +5,8 @@ require_relative "lib/outhad/integrations/rollout"
 Gem::Specification.new do |spec|
   spec.name = "outhad-integrations"
   spec.version = Outhad::Integrations::VERSION
-  spec.authors = ["Subin T P"]
-  spec.email = ["subin@outhad.com"]
+  spec.authors = ["Tanzi"]
+  spec.email = ["tanzi@outhad.com"]
 
   spec.summary = "Integration suite for open source reverse ETL platform"
   spec.description = "Outhad Integrations is a comprehensive Ruby gem designed to facilitate seamless connectivity between various data sources and SaaS platforms."
@@ -16,9 +16,9 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = ">= 2.6.0"
 
   # spec.metadata["allowed_push_host"] = nil
-  spec.metadata["github_repo"] = "https://github.com/Outhad/outhad"
+  spec.metadata["github_repo"] = "https://github.com/tanzil7890/outhad"
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/Outhad/outhad/tree/main/integrations"
+  spec.metadata["source_code_uri"] = "https://github.com/tanzil7890/outhad/tree/main/integrations"
   #spec.metadata["changelog_uri"] = "https://github.com/Outhad/outhad/blob/main/integrations/CHANGELOG.md"
 
   # Specify which files should be added to the gem when it is released.
@@ -26,7 +26,7 @@ Gem::Specification.new do |spec|
   spec.files = Dir.chdir(__dir__) do
     `git ls-files -z`.split("\x0").reject do |f|
       (File.expand_path(f) == __FILE__) ||
-        f.start_with?(*%w[bin/ test/ spec/ features/ .git .circleci appveyor Gemfile])
+        f.start_with?(*%w[bin/ test/ spec/ features/ .git .circleci appveyor Gemfile vendor/])
     end
   end
   spec.bindir = "exe"

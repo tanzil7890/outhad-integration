@@ -23,7 +23,7 @@ gem "sequel"
 
 gem "pg"
 
-gem "ruby-odbc", git: "https://github.com/Outhad-Search/ruby-odbc"
+gem "ruby-odbc"
 
 gem "webmock", "~> 3.0"
 
